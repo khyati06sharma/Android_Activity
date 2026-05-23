@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:background="#F2E5C6"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    >
+
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:background="#032D3F"
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:padding="8dp"
+        >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:text="User Registration Form">
+    </TextView>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="15dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textColor="#032d3f"
+            android:text="Name:-"
+            android:layout_marginRight="10dp"
+            android:textSize="23sp"/>
+        <EditText
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="8"
+            android:textColor="#043f57"
+            android:id="@+id/name"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="15dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:textColor="#032d3f"
+            android:textStyle="bold"
+            android:layout_height="wrap_content"
+            android:text="Mobile No. -:"
+            android:layout_marginRight="10dp"
+            android:textSize="23sp"/>
+        <EditText
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#043f57"
+            android:layout_weight="9"
+            android:id="@+id/mobile"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="15dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#032d3f"
+            android:textStyle="bold"
+            android:text="Address :-"
+            android:layout_marginRight="10dp"
+            android:textSize="23sp"/>
+        <EditText
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#043f57"
+            android:layout_weight="1"
+            android:id="@+id/address"/>
+    </LinearLayout>
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:id="@+id/radio">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#032d3f"
+            android:textStyle="bold"
+            android:text="Gender :"
+            android:textSize="24sp"
+            android:layout_marginLeft="15dp"
+            >
+
+        </TextView>
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#043f57"
+            android:textStyle="bold"
+            android:text="Male"
+            android:id="@+id/male"
+            android:layout_marginLeft="8dp"
+            android:textSize="20sp">
+
+        </RadioButton>
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#043f57"
+            android:text="Female"
+            android:textStyle="bold"
+            android:layout_marginLeft="10dp"
+            android:id="@+id/female"
+            android:textSize="20sp">
+
+        </RadioButton>
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#043f57"
+            android:text="Others"
+            android:textStyle="bold"
+            android:layout_marginLeft="10dp"
+            android:id="@+id/other"
+            android:textSize="20sp">
+
+        </RadioButton>
+    </RadioGroup>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textColor="#032d3f"
+            android:text="DOB :"
+            android:textSize="23sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginLeft="15dp">
+
+        </TextView>
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/baseline_calendar_month_24"
+            android:id="@+id/calendar">
+        </ImageButton>
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textColor="#032d3f"
+            android:text="Hobbies :"
+            android:textSize="23sp"
+            android:layout_marginLeft="15dp">
+
+        </TextView>
+        <CheckBox
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Reading "
+            android:textColor="#043f57"
+            android:textStyle="bold"
+            android:id="@+id/read"
+            android:textSize="20sp">
+
+        </CheckBox>
+        <CheckBox
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dancing"
+            android:textColor="#043f57"
+            android:textStyle="bold"
+            android:id="@+id/dance"
+            android:textSize="20sp">
+
+        </CheckBox>
+
+    </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="114dp">
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Singing   "
+                android:textColor="#043f57"
+                android:textStyle="bold"
+                android:id="@+id/sing"
+                android:textSize="20sp"
+                >
+
+            </CheckBox>
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Travelling"
+                android:textColor="#043f57"
+                android:textStyle="bold"
+                android:id="@+id/travel"
+                android:textSize="20sp">
+
+            </CheckBox>
+
+        </LinearLayout>
+
+    </LinearLayout>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:textSize="20sp"
+        android:backgroundTint="#032d3f"
+        android:layout_marginTop="10dp"
+        android:id="@+id/submit"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="23sp"
+        android:id="@+id/opName"
+        >
+
+    </TextView>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="23sp"
+        android:textColor="#043f57"
+        android:textStyle="bold"
+        android:id="@+id/opDOB"
+        >
+    </TextView>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="23sp"
+        android:textColor="#043f57"
+        android:id="@+id/opGender"
+        >
+    </TextView>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textColor="#043f57"
+        android:textSize="23sp"
+        android:id="@+id/opHobbies"
+        >
+    </TextView>
+
+</LinearLayout>
